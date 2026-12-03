@@ -40,7 +40,7 @@ frequency and effect across leagues; do not silently remove them.
 - [ ] Narrative graphic: team-type comparison with a finding-based title,
       annotation/highlight, and source in caption, chosen after seeing results.
 - [ ] Conclusion: direct answer, uncertainty, two limitations, next step.
-- [ ] AI Use links to completed per-member entries in ai-log.md.
+- [ ] AI Use links to ai-log.md, indexing completed individual ai-logs/ files.
 - [ ] References include data, adapted code, and package citations.
 - [ ] Every figure/table has label, caption, text reference, and interpretation;
       every figure has alt text, readable axes, and accessible colors.
