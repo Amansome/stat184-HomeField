@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.quarto/
+~$*
+.DS_Store
+Thumbs.db
+.Renviron
+# Keep report.html, report.docx, and report assets tracked.

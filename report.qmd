@@ -1,0 +1,223 @@
+---
+title: "Home Field: Comparing Home Team Win Percentages"
+author: "Aman Agrawal, Ryan Loven, Blake Gray, Harsha Seeram"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+  docx:
+    toc: true
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+library(tidyverse)
+library(knitr)
+source("R/functions.R")
+```
+
+> Planning scaffold: no data, statistical results, or findings have been
+> generated. Replace TODO prompts as the group completes the work.
+
+# Introduction
+
+How does home team win percentage vary across teams in the NFL, Premier
+League, NBA, and MLB during the 2025/2026 study period? Which types of teams
+win most often at home, and how do league percentages compare?
+
+We define home win percentage as home wins divided by all completed home
+games, multiplied by 100. Draws and ties remain in the denominator. Their
+frequency and effect on cross-sport comparisons are part of our analysis.
+
+TODO: Explain why this question matters, record expectations before testing,
+and briefly describe the approach. Confirm each league's exact season and
+whether the analysis covers regular-season games only. Clarify any
+fan-attendance language before making claims.
+
+# Data
+
+TODO: Cite each source and original provider; describe collection/retrieval,
+coverage, terms, exact season, and who or what is missing. Standardized game
+data will contain one row per eligible game; team summaries will contain one
+row per team within a league and season. Explain both units of observation.
+
+```{r}
+#| label: load-data
+# TODO: Read unchanged local files from data/raw/ using relative paths.
+# Keep distinct objects for raw data and cleaned data.
+```
+
+```{r}
+#| label: inspect-raw-data
+# TODO: Show glimpse() or head() and inspect missing values and game IDs.
+# Report raw row and column counts with inline R in the prose below.
+```
+
+TODO: Replace data-derived counts in prose with inline R expressions once
+the corresponding objects exist. Do not type results manually.
+
+```{r}
+#| label: tbl-variables
+#| tbl-cap: "Definitions of the variables used in the analysis."
+# TODO: Build a variable dictionary and display it with knitr::kable().
+# Include name, type, units, and meaning for all variables actually used.
+# Candidates: sport, season, game_id, game_date, home_team, away_team,
+# home_score, away_score, home_win, and the agreed team-type variables.
+```
+
+TODO: Refer to @tbl-variables in the final text and explain the important
+definitions, including different score units across sports.
+
+# Wrangling
+
+TODO: Describe each step in a sentence immediately before its code. Inspect
+missingness first, explain each exclusion, and show row counts before and
+after every filter and join. Distinguish draws from unfinished games.
+
+```{r}
+#| label: clean-nfl
+# TODO: Implement and source R/clean_nfl.R; show the checks here.
+```
+
+```{r}
+#| label: clean-premier-league
+# TODO: Implement and source R/clean_premier_league.R; retain draws.
+```
+
+```{r}
+#| label: clean-nba
+# TODO: Implement and source R/clean_nba.R; count each game once.
+```
+
+```{r}
+#| label: clean-mlb
+# TODO: Implement and source R/clean_mlb.R; verify unique game IDs.
+```
+
+TODO: Explain at least three wrangling steps such as filter(), mutate(),
+and group_by()/summarise(). Define the shared summary function in
+R/functions.R and explain its inputs and outputs.
+
+```{r}
+#| label: use-summary-function
+# TODO: Call the shared summary function for at least two sports.
+# Its denominator must include every eligible completed game, including ties.
+```
+
+TODO: Explain why tables are stacked and why a separate meaningful join is
+needed. One planned join combines home and away summaries by sport, season,
+and team, supporting team comparisons. Check key uniqueness and unmatched
+keys, and verify that the join does not duplicate team rows.
+
+```{r}
+#| label: combine-and-join
+# TODO: Implement and source R/combine_data.R; show row-count checks.
+```
+
+```{r}
+#| label: inspect-clean-data
+# TODO: Show glimpse() or head() of cleaned games and joined team summaries.
+# Summarize removed/missing rows and explain decisions in the text.
+```
+
+# Exploring
+
+```{r}
+#| label: tbl-summary
+#| tbl-cap: "Game counts, outcomes, and team home win percentages by sport."
+# TODO: Use knitr::kable() for a rounded, clearly labeled summary table.
+# Include league games/wins/draws and center/spread of team percentages.
+# League win percentage uses total wins / total games, not an unweighted
+# mean of team percentages when teams have unequal game counts.
+```
+
+TODO: Refer to @tbl-summary and explain the counts, center, and spread with
+inline R values. Identify unequal game counts and draw frequencies.
+
+```{r}
+#| label: fig-distribution
+#| fig-cap: "Distribution of team home win percentages within each sport."
+#| fig-alt: "Pending data: planned separate distributions of team home win percentages for each league."
+# TODO: Plot distributions of team home win percentages by sport.
+# Select a suitable histogram or boxplot; label percentages clearly.
+```
+
+TODO: Describe @fig-distribution in one to three sentences: shape, center,
+spread, and unusual values. Check whether small samples explain extremes;
+do not drop unusual teams just because their results are extreme.
+
+# Analysis
+
+TODO: Prespecify the confirmatory question before running tests. Possible
+questions concern differences in home win percentages across leagues or
+agreed team types. Record the final question here.
+
+TODO: State null and alternative hypotheses if using a test; justify the
+method, sample sizes, and assumptions. Account for draws when choosing a
+benchmark: 50% is not automatically a no-home-advantage baseline. Discuss
+repeated appearances of teams/opponents and limitations of independence.
+
+```{r}
+#| label: confirmatory-analysis
+# TODO: Compute the chosen estimate, confidence interval, and test if used.
+# Do not select team-type thresholds based on whichever produces significance.
+# If making multiple comparisons, explain how they are handled.
+```
+
+TODO: Use inline R for estimates, intervals, and p-values; interpret the
+result in plain words. A high home win percentage may reflect team strength.
+Observational comparisons do not establish that fans caused the difference.
+
+# Graphics
+
+```{r}
+#| label: fig-league-comparison
+#| fig-cap: "Home team win percentages across leagues, retaining draws and ties."
+#| fig-alt: "Pending data: planned comparison of league home win percentages, with completed game counts and draw context."
+# TODO: Compare league home win percentages; include uncertainty if justified.
+# Provide game counts and draw context; use readable percentage axes.
+```
+
+TODO: Refer to @fig-league-comparison and explain what readers should notice
+in one to three sentences. Include source information in the caption.
+
+```{r}
+#| label: fig-team-types
+#| fig-cap: "Planned narrative comparison of home win percentages by team type; source to be added."
+#| fig-alt: "Pending definitions and data: planned comparison of home win percentages for agreed team types within each sport."
+# TODO: Make a narrative figure after defining team types and examining data.
+# Use a finding-based title, annotation/highlight, and source in the caption.
+# Use accessible colors and a legend if color or shape carries meaning.
+```
+
+TODO: Refer to @fig-team-types and state its supported finding in one to
+three sentences. Replace all placeholder alt text with actual descriptions.
+
+# Conclusion
+
+TODO: Answer the questions directly with inline R results and uncertainty.
+Discuss at least two limitations (for example draws, season comparability,
+team strength/schedules, and repeated team observations). State one next
+step with more time or data. Do not invent findings to fill this section.
+
+# AI Use
+
+Codex helped plan and create this repository scaffold following group-member
+instructions. The group remains responsible for checking code, methods, and
+interpretations. See [the per-member AI use log](ai-log.md).
+
+TODO: Update this summary as work proceeds and supply all conversation links
+or prompt/response records in the log and README.
+
+# References
+
+TODO: Cite the final selected data sources, adapted code, and main R packages
+in a consistent style. Obtain package citations with citation() outside the
+report or in a labeled chunk if appropriate. Add the required Retrosheet
+notice from its source after checking the terms. Candidate source links are
+in README.md; they are not yet verified final citations.
