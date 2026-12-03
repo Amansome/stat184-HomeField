@@ -209,7 +209,8 @@ step with more time or data. Do not invent findings to fill this section.
 
 Codex helped plan and create this repository scaffold following group-member
 instructions. The group remains responsible for checking code, methods, and
-interpretations. See [the per-member AI use log](ai-log.md).
+interpretations. See [the AI use log index](ai-log.md), which links to each
+member's individual conversation log.
 
 TODO: Update this summary as work proceeds and supply all conversation links
 or prompt/response records in the log and README.

@@ -107,7 +107,8 @@ substitutes. Target 2–3 pages, or ask the instructor about additional space.
 | `data/clean/` | Optional derived data with generating code retained |
 | `docs/project-checklist.md` | Deliverables, decisions, and verification |
 | `docs/reflection-template.md` | Individual contribution reflection prompts |
-| `ai-log.md` | AI conversations grouped by individual |
+| `ai-log.md` | Index linking to each member's AI log |
+| `ai-logs/` | Individual logs with numbered conversation entries |
 
 ## Collaboration and attribution
 
@@ -116,12 +117,12 @@ finished, and review branch changes before merging. Do not commit secrets,
 private personal data, or R session files. Keep data files below GitHub size
 limits; consult the instructor if files exceed 50 MB or cannot be shared.
 
-Record **every member's** AI conversation and adapted code source in
-[ai-log.md](ai-log.md). Conversation links and external code citations still
+Record **every member's** AI conversations in their individual log, linked
+from [ai-log.md](ai-log.md). Conversation links and external code citations still
 need to be supplied; none are invented here. List them here as well:
 
-- Ryan: TODO — share link for the scaffold planning/creation conversation.
-- Aman: TODO — list conversations/code sources, or state none used.
-- Blake: TODO — list conversations/code sources, or state none used.
-- Harsha: TODO — list conversations/code sources, or state none used.
+- [Ryan's log](ai-logs/ryan.md): TODO — add conversation share links.
+- [Aman's log](ai-logs/aman.md): TODO — document individual AI use.
+- [Blake's log](ai-logs/blake.md): TODO — document individual AI use.
+- [Harsha's log](ai-logs/harsha.md): TODO — document individual AI use.
 - Other adapted code: TODO — cite sources, or confirm none used.
