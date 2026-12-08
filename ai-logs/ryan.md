@@ -21,6 +21,14 @@ sequentially and copy the entry template for additional conversations.
 Follow-up: Split AI documentation into individual logs to accommodate
 multiple conversations per person and reduce simultaneous edits.
 
+Follow-up (2026-12-08): Asked Codex to complete the Premier League cleaning
+script using my short section-comment style and the project requirements.
+Used explicit date parsing, missingness and fixture checks, descriptive
+column names, outcome indicators that retain draws, and row-count checks.
+Codex ran the script against the saved CSV: all 380 games were retained and
+all validation checks passed. Personal review and report integration remain
+pending; team summaries, the shared function, and joins are later steps.
+
 
 ## Entry template (copy for each additional conversation)
 
