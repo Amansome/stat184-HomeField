@@ -1,6 +1,14 @@
 # Owner: Ryan Loven
-# TODO: Read saved Premier League source files using relative paths.
-# TODO: Confirm the 2025/26 season, final results, and match uniqueness.
-# TODO: Inspect missingness; retain draws in completed match counts.
-# TODO: Create games_premier_league; document all row changes.
-# TODO: Call this script from report.qmd when implemented. No downloads here.
+
+#Reading the CSV and saving into a table
+prem_raw <- read_csv(
+  "data/raw/premier_league_2025_26.csv"
+)
+
+#shows column names, types, example values
+glimpse(prem_raw)
+
+#checks the size (should be 380 x 22)
+nrow(prem_raw)
+ncol(prem_raw)
+
