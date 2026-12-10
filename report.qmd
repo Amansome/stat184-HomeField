@@ -94,9 +94,14 @@ after every filter and join. Distinguish draws from unfinished games.
 # TODO: Implement and source R/clean_nba.R; count each game once.
 ```
 
+The supplied MLB table has one row per team, not one row per game. The
+cleaning script parses the overall and home/away records into numeric counts,
+checks that the totals agree, and calculates home and away winning percentages.
+
 ```{r}
 #| label: clean-mlb
-# TODO: Implement and source R/clean_mlb.R; verify unique game IDs.
+source("R/clean_mlb.R")
+head(mlb_standings_clean)
 ```
 
 TODO: Explain at least three wrangling steps such as filter(), mutate(),
