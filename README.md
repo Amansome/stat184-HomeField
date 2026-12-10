@@ -100,8 +100,9 @@ substitutes. Target 2–3 pages, or ask the instructor about additional space.
 | Path | Purpose |
 |---|---|
 | `report.qmd` | Single report, writing prompts, and labeled code placeholders |
-| `R/functions.R` | Shared function placeholder |
+| `R/functions.R` | Shared league/team summaries and checked home-away join |
 | `R/clean_*.R` | Sport-specific cleaning plans |
+| `R/summarise_premier_league.R` | Calls the shared function for Premier League checks |
 | `R/combine_data.R` | Stacking, checked joins, and summaries plan |
 | `data/raw/` | Unmodified source files and provenance |
 | `data/clean/` | Optional derived data with generating code retained |
