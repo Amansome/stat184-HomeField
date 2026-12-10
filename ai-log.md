@@ -53,6 +53,22 @@ after confirming your individual use.
   standings data separate from game-level project data because a standings
   payload does not provide one row per game.
 
+### Conversation 2 — Add supplied home/away records
+
+- Link: Not available for this API session; no shareable transcript link was
+  provided by the environment.
+- Tool: Copilot SDK in VS Code
+- Date: 2026-12-10
+- Group member(s) who used it: Harsha Seeram
+- What we asked for: Push the provided `mlb_standings_2026.csv` data to the
+  separate MLB branch.
+- What we used, changed or rejected, and why: Copied the supplied CSV unchanged
+  to `data/clean/mlb_home_away_records_2026.csv`, keeping it separate from the
+  API-generated file because its schema includes home/away W-L records and does
+  not include the API file's team IDs/division fields. Documented that its
+  original source was not included. Verified 30 unique teams and reconciled
+  overall wins/losses and winning percentages against home/away records.
+
 ## Entry template
 
 - Link:
