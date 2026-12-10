@@ -34,8 +34,24 @@ after confirming your individual use.
 
 ## Harsha Seeram
 
-TODO — add each conversation using the template below, or state none used
-after confirming your individual use.
+### Conversation 1 — Extract MLB standings
+
+- Link: Not available for this API session; no shareable transcript link was
+  provided by the environment.
+- Tool: Copilot SDK in VS Code
+- Date: 2026-12-10
+- Group member(s) who used it: Harsha Seeram
+- What we asked for: Download and extract the MLB standings from the supplied
+  MLB link into the project folders, add it to the AI log, and keep the work
+  on a separate Git branch.
+- What we used, changed or rejected, and why: Created branch
+  `feature/mlb-standings-extraction`; preserved the official MLB Stats API JSON
+  unchanged in `data/raw/`; implemented `R/clean_mlb.R` to read that saved JSON
+  and write `data/clean/mlb_standings_2026.csv`; updated raw/clean provenance
+  notes and the Quarto MLB chunk. Verified 30 unique team rows across six
+  divisions and that every team's games played equals wins plus losses. Kept
+  standings data separate from game-level project data because a standings
+  payload does not provide one row per game.
 
 ## Entry template
 

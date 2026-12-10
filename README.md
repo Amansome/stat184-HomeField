@@ -71,7 +71,7 @@ Confirm 2025/2026 coverage before choosing files.
 | NBA | [hoopR team box scores](https://search.r-project.org/CRAN/refmans/hoopR/html/load_nba_team_box.html) | TODO: verify data terms; package licensing does not establish data rights. |
 | NFL | [nflreadr schedules](https://cloud.r-project.org/web/packages/nflreadr/vignettes/dictionary_schedules.html) | TODO: verify underlying data redistribution terms. |
 | Premier League | [DataHub / Football Data UK results](https://datahub.io/core/english-premier-league) | Proposal lists ODC-PDDL; TODO: verify chosen files and original source terms. |
-| MLB | [Retrosheet CSV downloads](https://www.retrosheet.org/downloads/csvdownloads.html) | TODO: verify availability/terms and include the required Retrosheet notice verbatim from the source. |
+| MLB | [MLB standings](https://www.mlb.com/standings/mlb) with the [official MLB Stats API payload](https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026&standingsTypes=regularSeason&hydrate=division) | Copyright notice recorded in `data/raw/README.md`; standings data are not game-level observations. |
 
 For each file, record source URL, collector/provider, retrieval date, season,
 units, row meaning, license, and exclusions in `data/raw/README.md`.
@@ -123,5 +123,5 @@ need to be supplied; none are invented here. List them here as well:
 - Ryan: TODO — share link for the scaffold planning/creation conversation.
 - Aman: TODO — list conversations/code sources, or state none used.
 - Blake: TODO — list conversations/code sources, or state none used.
-- Harsha: TODO — list conversations/code sources, or state none used.
+- Harsha: Copilot SDK in VS Code — see Conversation 1 in [ai-log.md](ai-log.md).
 - Other adapted code: TODO — cite sources, or confirm none used.

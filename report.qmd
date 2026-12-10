@@ -96,7 +96,10 @@ after every filter and join. Distinguish draws from unfinished games.
 
 ```{r}
 #| label: clean-mlb
-# TODO: Implement and source R/clean_mlb.R; verify unique game IDs.
+source("R/clean_mlb.R")
+mlb_standings <- readr::read_csv("data/clean/mlb_standings_2026.csv",
+                                 show_col_types = FALSE)
+head(mlb_standings)
 ```
 
 TODO: Explain at least three wrangling steps such as filter(), mutate(),
@@ -211,8 +214,10 @@ Codex helped plan and create this repository scaffold following group-member
 instructions. The group remains responsible for checking code, methods, and
 interpretations. See [the per-member AI use log](ai-log.md).
 
-TODO: Update this summary as work proceeds and supply all conversation links
-or prompt/response records in the log and README.
+For the MLB standings extraction, Copilot SDK in VS Code created the separate
+`feature/mlb-standings-extraction` branch and helped preserve and clean the
+official MLB standings payload. Its work is recorded in the Harsha Seeram entry
+in [the AI use log](ai-log.md).
 
 # References
 
