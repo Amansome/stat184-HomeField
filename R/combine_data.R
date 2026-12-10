@@ -1,4 +1,3 @@
-# Owner: Aman Agrawal; analysis: Ryan Loven
 # TODO: Validate matching column types before bind_rows() of game tables.
 # TODO: Summarize league records with one row per game; do not count both teams.
 # TODO: Build home and away team summaries with unique sport/season/team keys.
